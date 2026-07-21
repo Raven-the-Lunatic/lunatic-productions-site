@@ -288,19 +288,30 @@ section.alt {
   color: var(--text-dim-2);
 }
 
-.price-card .status {
+.price-card .cta-link {
   margin-top: 14px;
   display: inline-block;
-  font-size: 13px;
-  padding: 4px 12px;
+  font-size: 14px;
+  padding: 6px 18px;
   border-radius: 999px;
-  border: 1px solid var(--border-soft);
-  color: var(--text-dim-2);
+  border: 1px solid var(--gold);
+  color: var(--gold);
+  text-decoration: none;
+  transition: filter 0.15s ease, background 0.15s ease;
 }
 
-.price-card.free .status {
+.price-card .cta-link:hover {
+  filter: brightness(1.15);
+  background: rgba(201, 169, 97, 0.1);
+}
+
+.price-card.free .cta-link {
   border-color: #4fae8f;
   color: #6fe0a0;
+}
+
+.price-card.free .cta-link:hover {
+  background: rgba(111, 224, 160, 0.1);
 }
 
 .price-note {
